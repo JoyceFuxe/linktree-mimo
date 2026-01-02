@@ -1,0 +1,13 @@
+<DOCTYPE html>
+<html>
+<head> <title>Projeto no estilo Linktree</title>
+    <meta charset="UTF-8"></head>
+<body>
+<h1>Joyce Anair</h1>
+<h2>Futura Desenvolvedora Full Stack</h2>
+<img src="https://drive.google.com/file/d/1p9pTEHZiHJrCqc6UQYdAVuU0n68WPOO7/view?usp=drive_link" width="200" height="200">
+<p>Meus Links</p>
+<a href="https://www.instagram.com/jotranca/">Instagram Trancas</a><br>
+<a href="https://github.com/JoyceFuxe">GitHub</a>
+</body>
+</html>
